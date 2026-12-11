@@ -1,2 +1,5 @@
-My name is Ed Donner. I'm an entrepreneur, software engineer and data scientist. I'm originally from London, England, but I moved to NYC in 2000.
-I love all foods, particularly French food, but strangely I'm repelled by almost all forms of cheese. I'm not allergic, I just hate the taste! I make an exception for cream cheese and mozarella though - cheesecake and pizza are the greatest.
+My name is Dinesh Marupilla. I'm a Senior Automation Engineer with 10+ years of Quality Assurance experience across cybersecurity, networking, and full-stack test automation, 
+including mentoring and coordinating cross-functional QA efforts of 10+ engineers. 
+Skilled in end-to-end test planning, defect triage, regression and release readiness sign-off, 
+CI/CD-integrated automation, and AI-assisted development quality checks. 
+Recognized twice with Radware's SPOT Award (top 5% of engineers) for zero critical-severity production escapes across major release cycles.
